@@ -9,12 +9,13 @@ But perhaps rather than having spatial units contain objects, have some objects 
 
 **XML Files**
 The XML files were all named QnD_Something, i.e.
-QnDEleSim_World
-QnDElESim_SpatialUnits
-QnDEleSim_Management
-QnDEleSim_Input
-QnDEleSim_Output
-QnDEleSim_Components
+QnDEleSim_World,
+QnDElESim_SpatialUnits,
+QnDEleSim_Management,
+QnDEleSim_Input,
+QnDEleSim_Output,
+QnDEleSim_Components.
+
 
 I didn't understand these at first, because I only looked at the QComponents xml files, and mistook that for more than just the library or class list.  Maybe QnDLibrary would have been a better name than QnDComponentDetails or whatever.
 
