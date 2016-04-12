@@ -9,12 +9,17 @@ But perhaps rather than having spatial units contain objects, have some objects 
 
 **XML Files**
 The XML files were all named QnD_Something, i.e.
-QnDEleSim_World,
-QnDElESim_SpatialUnits,
+QnDEleSim_World, or CreateWorld
+
+QnDElESim_SpatialUnits, IdentifySpatialUnits
+
 QnDEleSim_Management,
-QnDEleSim_Input,
-QnDEleSim_Output,
-QnDEleSim_Components.
+
+QnDEleSim_Input, DefineInputs
+
+QnDEleSim_Output,  ChooseOutputs
+
+QnDEleSim_Components. Or component details. or DefineComponents
 
 
 I didn't understand these at first, because I only looked at the QComponents xml files, and mistook that for more than just the library or class list.  Maybe QnDLibrary would have been a better name than QnDComponentDetails or whatever.
@@ -24,3 +29,10 @@ In QnD we have three types:
 **C**Components, like CApples, 
 **D**Details, like DNumberOfApples,
 **P**Processes, like PEatApple.
+
+The single-letter prefixes are basically metadata.  They're not hard-baked rules, but they are good practices.
+
+**Thoughts on QnD**
+I like Kiker's framework, even if I'm not a fan of his actual code, or even of using XML.  I think it's now easier to write simple lua tables.
+
+QnD is used for spatial, agent based models.
