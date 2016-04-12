@@ -20,6 +20,6 @@ I didn't understand these at first, because I only looked at the QComponents xml
 
 **Objects**
 In QnD we have three types:
-**C**Components, like CApples
-**D**Details, like DNumberOfApples
-**P**Processes, like PEatApple
+**C**Components, like CApples, 
+**D**Details, like DNumberOfApples,
+**P**Processes, like PEatApple.
